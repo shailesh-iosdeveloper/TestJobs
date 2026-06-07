@@ -1,0 +1,754 @@
+{
+  "jobs": [
+    {
+      "id": "JOB001",
+      "title": "Senior iOS Engineer",
+      "company": "Apple",
+      "companyDescription": "Apple is a global technology company that designs consumer electronics, software, and services. With a commitment to innovation and privacy, Apple builds products that empower people around the world — from iPhone and Mac to Apple Watch, iPad, and its ecosystem of services.",
+      "location": "Cupertino, CA",
+      "remote": false,
+      "employmentType": "Full-time",
+      "salaryMin": 165000,
+      "salaryMax": 230000,
+      "currency": "$",
+      "description": "Join Apple's iOS Platform team to help shape the next generation of mobile experiences. You'll work on core iOS frameworks, collaborate with hardware and design teams, and ship software to billions of users worldwide. The role involves designing scalable APIs, mentoring junior engineers, and driving technical direction for critical iOS components.",
+      "requirements": [
+        "8+ years of professional iOS development",
+        "Expert-level Swift and Objective-C",
+        "Deep expertise in UIKit, SwiftUI, and Core Data",
+        "Proven track record shipping large-scale iOS apps",
+        "Experience with instruments and performance tuning",
+        "BS/MS in Computer Science or equivalent"
+      ],
+      "benefits": [
+        "Health & Dental",
+        "Stock Options (RSU)",
+        "401(k) Match",
+        "Employee Discounts",
+        "On-site Gym",
+        "Paid Parental Leave"
+      ],
+      "postedDate": "2026-05-28T00:00:00Z"
+    },
+    {
+      "id": "JOB002",
+      "title": "Android Engineer",
+      "company": "Google",
+      "companyDescription": "Google LLC is an American multinational technology company that focuses on search engine technology, online advertising, cloud computing, computer software, quantum computing, e-commerce, artificial intelligence, and consumer electronics.",
+      "location": "Mountain View, CA",
+      "remote": false,
+      "employmentType": "Full-time",
+      "salaryMin": 150000,
+      "salaryMax": 210000,
+      "currency": "$",
+      "description": "Google's Android team is looking for a passionate engineer to help build the world's most popular mobile operating system. You will work on Android core features, integrate new Google services into the platform, write clean and efficient Kotlin code, and influence the direction of Android development tooling.",
+      "requirements": [
+        "5+ years of Android development experience",
+        "Proficiency in Kotlin and Java",
+        "Experience with Jetpack libraries (Compose, ViewModel, Room)",
+        "Familiarity with the Android build system (Gradle)",
+        "Strong understanding of Android architecture patterns",
+        "Experience writing unit and UI tests"
+      ],
+      "benefits": [
+        "Comprehensive Health Insurance",
+        "Generous PTO",
+        "Free Meals On-site",
+        "Stock (GSU)",
+        "Tuition Reimbursement",
+        "Wellness Programs"
+      ],
+      "postedDate": "2026-05-30T00:00:00Z"
+    },
+    {
+      "id": "JOB003",
+      "title": "Full-Stack Engineer",
+      "company": "Stripe",
+      "companyDescription": "Stripe is a financial infrastructure platform for businesses. Millions of companies — from the world's largest enterprises to the most ambitious startups — use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.",
+      "location": "San Francisco, CA",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 140000,
+      "salaryMax": 195000,
+      "currency": "$",
+      "description": "Stripe is looking for a Full-Stack Engineer to build and maintain the financial infrastructure that powers internet commerce. You'll work on both the backend (Ruby, Go) and the frontend (TypeScript, React), design REST/GraphQL APIs, and collaborate with product managers and designers to ship polished developer experiences.",
+      "requirements": [
+        "4+ years full-stack development experience",
+        "Proficiency in TypeScript/JavaScript and at least one backend language",
+        "Experience with React or similar frontend frameworks",
+        "Solid understanding of REST and GraphQL API design",
+        "Familiarity with relational databases and SQL",
+        "Passion for developer experience and API design"
+      ],
+      "benefits": [
+        "Remote-first Culture",
+        "Competitive Equity",
+        "Healthcare & Dental",
+        "Home Office Stipend",
+        "Learning Budget",
+        "401(k)"
+      ],
+      "postedDate": "2026-06-01T00:00:00Z"
+    },
+    {
+      "id": "JOB004",
+      "title": "Machine Learning Engineer",
+      "company": "OpenAI",
+      "companyDescription": "OpenAI is an AI safety and research company with a mission to ensure that artificial general intelligence benefits all of humanity. OpenAI conducts world-class research on AI and builds safe and beneficial AI systems, deploying them in products like ChatGPT and the GPT API.",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "employmentType": "Full-time",
+      "salaryMin": 200000,
+      "salaryMax": 300000,
+      "currency": "$",
+      "description": "OpenAI is seeking ML Engineers to work on the frontier of AI research and deployment. You'll implement and scale novel deep learning architectures, run large-scale training experiments, develop efficient model inference pipelines, and collaborate closely with researchers to bring research breakthroughs to production.",
+      "requirements": [
+        "Strong proficiency in Python and PyTorch or JAX",
+        "Experience training and fine-tuning large language models",
+        "Familiarity with distributed training (FSDP, DeepSpeed, Megatron)",
+        "Understanding of transformer architectures",
+        "Ability to read and implement research papers",
+        "MS or PhD in Computer Science, Machine Learning, or related field preferred"
+      ],
+      "benefits": [
+        "Top-tier Compensation",
+        "Equity in OpenAI",
+        "Health, Dental & Vision",
+        "Unlimited PTO",
+        "Catered Meals",
+        "GPU Compute Budget"
+      ],
+      "postedDate": "2026-05-25T00:00:00Z"
+    },
+    {
+      "id": "JOB005",
+      "title": "Backend Engineer",
+      "company": "Netflix",
+      "companyDescription": "Netflix is the world's leading entertainment service with 270+ million paid memberships across 190 countries. Netflix engineers build the systems that deliver thousands of hours of content seamlessly to subscribers, maintaining exceptional reliability at massive scale.",
+      "location": "Los Gatos, CA",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 160000,
+      "salaryMax": 220000,
+      "currency": "$",
+      "description": "Netflix Engineering is looking for a Backend Engineer to build and operate distributed systems that serve hundreds of millions of users. You'll design and implement microservices using Java and Spring, participate in our on-call rotation, champion engineering excellence, and help drive the technical roadmap for your team.",
+      "requirements": [
+        "5+ years of backend software engineering experience",
+        "Strong Java or Kotlin skills",
+        "Experience with microservices and service-oriented architectures",
+        "Knowledge of cloud platforms (AWS preferred)",
+        "Experience with Cassandra, MySQL, or similar databases",
+        "Familiarity with Kafka or other messaging systems"
+      ],
+      "benefits": [
+        "Top-of-market Salary",
+        "Unlimited Vacation",
+        "Stock Options",
+        "401(k)",
+        "Health Benefits",
+        "Netflix Subscription"
+      ],
+      "postedDate": "2026-05-22T00:00:00Z"
+    },
+    {
+      "id": "JOB006",
+      "title": "React Native Developer",
+      "company": "Shopify",
+      "companyDescription": "Shopify is a leading global commerce company, providing trusted tools to start, grow, market, and manage a retail business of any size. Shopify makes commerce better for everyone with a platform and services that are engineered for reliability, while delivering a better shopping experience for consumers.",
+      "location": "Ottawa, Canada",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 110000,
+      "salaryMax": 160000,
+      "currency": "$",
+      "description": "Shopify is looking for a React Native developer to work on our mobile commerce platform. You'll build high-performance cross-platform features, bridge native iOS/Android APIs, improve app startup performance and memory footprint, and work closely with design to create delightful shopping experiences.",
+      "requirements": [
+        "3+ years of React Native development",
+        "Proficiency in TypeScript",
+        "Experience bridging native modules (iOS and Android)",
+        "Understanding of Redux or Zustand state management",
+        "Familiarity with GraphQL and Apollo Client",
+        "Experience with CI/CD pipelines for mobile apps"
+      ],
+      "benefits": [
+        "Fully Remote",
+        "Health Insurance",
+        "RSU Grants",
+        "Home Office Budget",
+        "Professional Development",
+        "Flexible Hours"
+      ],
+      "postedDate": "2026-06-02T00:00:00Z"
+    },
+    {
+      "id": "JOB007",
+      "title": "Site Reliability Engineer",
+      "company": "LinkedIn",
+      "companyDescription": "LinkedIn is the world's largest professional network, helping people find the jobs and opportunities they want, and connecting them with the people who can help. LinkedIn has over 1 billion members across 200 countries and territories.",
+      "location": "Sunnyvale, CA",
+      "remote": false,
+      "employmentType": "Full-time",
+      "salaryMin": 145000,
+      "salaryMax": 200000,
+      "currency": "$",
+      "description": "LinkedIn's SRE team is seeking an engineer to ensure our platform maintains its 99.99% uptime SLA. You'll automate deployment pipelines, build runbooks and incident playbooks, drive post-mortems, design for failure with chaos engineering, and contribute to our internal observability platform built on top of OpenTelemetry.",
+      "requirements": [
+        "4+ years SRE or DevOps experience",
+        "Proficiency in Python, Go, or Bash scripting",
+        "Experience with Kubernetes and Docker",
+        "Familiarity with Terraform and infrastructure-as-code",
+        "Experience with monitoring tools (Grafana, Prometheus, Datadog)",
+        "Strong understanding of networking and Linux"
+      ],
+      "benefits": [
+        "Health & Wellness",
+        "RSUs",
+        "401(k)",
+        "On-site Gym",
+        "Paid Time Off",
+        "Learning Stipend"
+      ],
+      "postedDate": "2026-05-18T00:00:00Z"
+    },
+    {
+      "id": "JOB008",
+      "title": "Frontend Engineer",
+      "company": "Airbnb",
+      "companyDescription": "Airbnb is an online marketplace for lodging, primarily homestays for vacation rentals, and tourism activities. Based in San Francisco, California, the platform is accessible via website and mobile app. Since 2008, it has helped millions of hosts and guests create unique travel experiences.",
+      "location": "San Francisco, CA",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 135000,
+      "salaryMax": 185000,
+      "currency": "$",
+      "description": "Airbnb's Frontend team is building the interfaces that make travel magical for millions of hosts and guests. You'll work with React, TypeScript, and our design system to ship highly accessible and performant web experiences, conduct A/B experiments, improve Core Web Vitals, and contribute to our component library.",
+      "requirements": [
+        "4+ years of frontend development",
+        "Expert React and TypeScript skills",
+        "Strong understanding of web performance (LCP, FID, CLS)",
+        "Experience with accessibility (WCAG 2.1 AA)",
+        "Familiarity with CSS-in-JS or Tailwind",
+        "Experience working with design systems"
+      ],
+      "benefits": [
+        "Airbnb Travel Credits",
+        "Remote Work Flexibility",
+        "Stock Options",
+        "Health Coverage",
+        "Home Office Setup",
+        "401(k)"
+      ],
+      "postedDate": "2026-05-29T00:00:00Z"
+    },
+    {
+      "id": "JOB009",
+      "title": "Data Scientist",
+      "company": "Uber",
+      "companyDescription": "Uber is a technology company that offers ride-hailing, food delivery (Uber Eats), package delivery, couriers, freight transportation, and, through a partnership with Lime, electric bicycle and motorized scooter rental. The company is based in San Francisco, California.",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "employmentType": "Full-time",
+      "salaryMin": 130000,
+      "salaryMax": 180000,
+      "currency": "$",
+      "description": "Uber Data Science is looking for a scientist to improve driver-rider matching, surge pricing algorithms, and estimated time of arrival (ETA) models. You'll use Python, SQL, Spark, and causal inference techniques to design experiments, build predictive models, and translate complex insights into product decisions.",
+      "requirements": [
+        "MS or PhD in Statistics, Mathematics, or related field",
+        "3+ years industry data science experience",
+        "Proficiency in Python (pandas, scikit-learn, statsmodels)",
+        "Strong SQL and Spark skills",
+        "Experience with A/B testing and experiment design",
+        "Ability to communicate results to non-technical stakeholders"
+      ],
+      "benefits": [
+        "Uber Credits",
+        "Health Insurance",
+        "Stock Options",
+        "401(k)",
+        "Flexible PTO",
+        "Commuter Benefits"
+      ],
+      "postedDate": "2026-05-15T00:00:00Z"
+    },
+    {
+      "id": "JOB010",
+      "title": "Cloud Solutions Architect",
+      "company": "Microsoft",
+      "companyDescription": "Microsoft Corporation is an American multinational technology corporation that develops and supports software, services, devices, and solutions. Microsoft's mission is to empower every person and every organization on the planet to achieve more.",
+      "location": "Redmond, WA",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 150000,
+      "salaryMax": 210000,
+      "currency": "$",
+      "description": "Microsoft Azure is seeking a Cloud Solutions Architect to help enterprise customers design, build, and migrate to the cloud. You'll work closely with customers and internal teams, architect multi-cloud and hybrid solutions, create reference architectures, deliver workshops, and act as a trusted technical advisor throughout the customer journey.",
+      "requirements": [
+        "6+ years cloud architecture experience",
+        "Azure certifications (Solutions Architect Expert preferred)",
+        "Experience with IaC (Bicep, Terraform)",
+        "Knowledge of security, compliance, and governance frameworks",
+        "Experience designing distributed and event-driven systems",
+        "Strong customer-facing communication skills"
+      ],
+      "benefits": [
+        "Comprehensive Healthcare",
+        "Stock Awards",
+        "Generous 401(k)",
+        "Flexible Work Hours",
+        "Microsoft 365 Benefits",
+        "Education Assistance"
+      ],
+      "postedDate": "2026-06-03T00:00:00Z"
+    },
+    {
+      "id": "JOB011",
+      "title": "iOS Developer",
+      "company": "Spotify",
+      "companyDescription": "Spotify is a Swedish audio streaming and media services provider, founded in 2006. With 600 million+ monthly active users across 180+ markets, Spotify is the world's most popular audio streaming platform.",
+      "location": "New York, NY",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 125000,
+      "salaryMax": 175000,
+      "currency": "$",
+      "description": "Spotify's Mobile team is looking for an iOS Developer to work on our streaming and discovery features. You'll build new user-facing features using Swift and SwiftUI, improve app performance and crash-free rates, integrate with our backend APIs using Combine, and experiment with AI-powered personalization features.",
+      "requirements": [
+        "3+ years of iOS development",
+        "Strong Swift and SwiftUI skills",
+        "Experience with Combine or async/await",
+        "Knowledge of audio playback APIs (AVFoundation)",
+        "Experience with RESTful and GraphQL APIs",
+        "Familiarity with A/B testing frameworks"
+      ],
+      "benefits": [
+        "Spotify Premium",
+        "Remote Work",
+        "Stock Options",
+        "Health Benefits",
+        "Music Budget",
+        "Learning Allowance"
+      ],
+      "postedDate": "2026-05-20T00:00:00Z"
+    },
+    {
+      "id": "JOB012",
+      "title": "DevOps Engineer",
+      "company": "Amazon",
+      "companyDescription": "Amazon is guided by four principles: customer obsession, passion for invention, commitment to operational excellence, and long-term thinking. Amazon is driven by the excitement of building technologies, inventing products, and providing services that change lives.",
+      "location": "Seattle, WA",
+      "remote": false,
+      "employmentType": "Full-time",
+      "salaryMin": 140000,
+      "salaryMax": 190000,
+      "currency": "$",
+      "description": "Amazon Web Services is seeking a DevOps Engineer to improve the developer experience for teams building on AWS. You'll design and automate deployment pipelines using AWS CodePipeline and CDK, implement monitoring with CloudWatch and X-Ray, build self-service developer tooling, and drive a culture of operational excellence.",
+      "requirements": [
+        "5+ years DevOps or platform engineering experience",
+        "Expertise in AWS services (EC2, ECS, Lambda, RDS)",
+        "Strong Python or Go scripting skills",
+        "Experience with CDK or CloudFormation",
+        "Kubernetes and Docker proficiency",
+        "Experience with incident management and on-call"
+      ],
+      "benefits": [
+        "Amazon RSUs",
+        "Health & Dental",
+        "401(k) with Match",
+        "Relocation Assistance",
+        "On-site Amenities",
+        "Employee Discounts"
+      ],
+      "postedDate": "2026-05-10T00:00:00Z"
+    },
+    {
+      "id": "JOB013",
+      "title": "Senior Swift Developer",
+      "company": "Lyft",
+      "companyDescription": "Lyft is an American company offering ride-hailing, ridesharing, electric scooter, electric bicycle, and rental car services. As a mission-driven company, Lyft is committed to improving people's lives with the world's best transportation, while also caring about our planet.",
+      "location": "San Francisco, CA",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 145000,
+      "salaryMax": 195000,
+      "currency": "$",
+      "description": "Lyft's Driver App team is looking for a Senior Swift Developer to build the iOS app used by millions of drivers every day. You'll architect new features with TCA (The Composable Architecture), improve app reliability and startup performance, integrate with real-time ride-matching APIs, and mentor a team of mobile engineers.",
+      "requirements": [
+        "5+ years iOS development",
+        "Expert Swift skills",
+        "Experience with TCA, MVVM, or similar architectures",
+        "Familiarity with MapKit and Core Location",
+        "Strong unit testing and TDD mindset",
+        "Experience with modular app architecture"
+      ],
+      "benefits": [
+        "Lyft Credits",
+        "Remote Work",
+        "Stock Options",
+        "Healthcare",
+        "401(k)",
+        "Mental Health Support"
+      ],
+      "postedDate": "2026-06-04T00:00:00Z"
+    },
+    {
+      "id": "JOB014",
+      "title": "Security Engineer",
+      "company": "Cloudflare",
+      "companyDescription": "Cloudflare is an American content delivery network and DDoS mitigation company headquartered in San Francisco. Its network protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code.",
+      "location": "Austin, TX",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 135000,
+      "salaryMax": 185000,
+      "currency": "$",
+      "description": "Cloudflare Security Engineering is looking for a Security Engineer to protect the infrastructure that safeguards millions of websites. You'll conduct threat modeling, build automated security scanning pipelines, review code for vulnerabilities, respond to security incidents, and champion secure-by-default engineering practices across the organization.",
+      "requirements": [
+        "4+ years security engineering experience",
+        "Knowledge of OWASP Top 10 and common vulnerabilities",
+        "Experience with threat modeling and penetration testing",
+        "Familiarity with cloud security (AWS/GCP/Azure)",
+        "Programming skills in Python or Go",
+        "CISSP, OSCP, or similar certification preferred"
+      ],
+      "benefits": [
+        "Remote-first",
+        "Stock Options",
+        "Health & Dental",
+        "Learning Budget",
+        "Home Office Setup",
+        "Flexible PTO"
+      ],
+      "postedDate": "2026-05-26T00:00:00Z"
+    },
+    {
+      "id": "JOB015",
+      "title": "Staff Mobile Engineer",
+      "company": "DoorDash",
+      "companyDescription": "DoorDash is an American company that operates an online food ordering and food delivery platform. It connects customers with their favorite local and national businesses in more than 27 countries across the globe. DoorDash is the largest food delivery company in the United States.",
+      "location": "San Francisco, CA",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 180000,
+      "salaryMax": 250000,
+      "currency": "$",
+      "description": "DoorDash's Mobile Platform team is hiring a Staff Mobile Engineer to lead technical strategy for our iOS and Android apps used by millions of Dashers and customers. You'll define mobile architecture standards, lead cross-team initiatives, drive company-wide improvements in app performance and reliability, and mentor senior engineers.",
+      "requirements": [
+        "8+ years mobile engineering experience",
+        "Experience leading mobile architecture across multiple teams",
+        "Expert-level iOS (Swift) or Android (Kotlin) skills",
+        "Experience with large-scale app modularization",
+        "Strong cross-functional collaboration and communication",
+        "Track record of impactful technical leadership"
+      ],
+      "benefits": [
+        "DashPass",
+        "Remote Work",
+        "Stock Options",
+        "Comprehensive Healthcare",
+        "Fertility Benefits",
+        "401(k) Match"
+      ],
+      "postedDate": "2026-05-31T00:00:00Z"
+    },
+    {
+      "id": "JOB016",
+      "title": "iOS Engineer",
+      "company": "Snap Inc.",
+      "companyDescription": "Snap Inc. is a technology company that believes the camera presents the greatest opportunity to improve the way people live and communicate. Snap contributes to human progress by empowering people to express themselves, live in the moment, learn about the world, and have fun together.",
+      "location": "Santa Monica, CA",
+      "remote": false,
+      "employmentType": "Full-time",
+      "salaryMin": 130000,
+      "salaryMax": 180000,
+      "currency": "$",
+      "description": "Snap's Camera Platform team is looking for an iOS Engineer to work on the real-time AR and image processing pipeline powering Snapchat Lenses. You'll build high-performance compute pipelines using Metal and AVFoundation, optimize image processing algorithms, integrate with our Lens Studio SDK, and push the boundaries of mobile AR.",
+      "requirements": [
+        "4+ years iOS development",
+        "Experience with AVFoundation and camera APIs",
+        "Knowledge of Metal or OpenGL ES",
+        "Familiarity with ARKit and Vision framework",
+        "Strong C++ or Objective-C++ skills a plus",
+        "Passion for creative and visual experiences"
+      ],
+      "benefits": [
+        "Snap Score Perks",
+        "Health Insurance",
+        "Stock Options",
+        "Catered Meals",
+        "On-site Gym",
+        "Paid Time Off"
+      ],
+      "postedDate": "2026-05-17T00:00:00Z"
+    },
+    {
+      "id": "JOB017",
+      "title": "Platform Engineer",
+      "company": "Slack",
+      "companyDescription": "Slack is a cloud-based team communication platform developed by Slack Technologies, which is now owned by Salesforce. Slack provides persistent chat rooms organized by topic, private groups, and direct messaging, helping teams communicate and collaborate effectively.",
+      "location": "San Francisco, CA",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 145000,
+      "salaryMax": 195000,
+      "currency": "$",
+      "description": "Slack's Developer Platform team is building the next-generation workflow automation and app integration platform. You'll design APIs and SDKs used by thousands of third-party developers, build Slack's Block Kit UI framework, implement platform features in Node.js and Go, and help define the developer experience for our Bolt framework.",
+      "requirements": [
+        "5+ years platform or API engineering experience",
+        "Proficiency in Node.js or Go",
+        "Experience designing RESTful or event-driven APIs",
+        "Strong understanding of OAuth 2.0 and developer authentication",
+        "Experience building SDKs or developer tooling",
+        "A passion for developer experience"
+      ],
+      "benefits": [
+        "Remote Work",
+        "Salesforce Stock",
+        "Health & Dental",
+        "Unlimited PTO",
+        "Learning Budget",
+        "Home Office Stipend"
+      ],
+      "postedDate": "2026-05-23T00:00:00Z"
+    },
+    {
+      "id": "JOB018",
+      "title": "Junior iOS Developer",
+      "company": "Robinhood",
+      "companyDescription": "Robinhood Markets is an American financial services company headquartered in Menlo Park, California that offers commission-free trades of stocks, ETFs, and cryptocurrencies via a mobile app. Its mission is to democratize finance for all.",
+      "location": "Menlo Park, CA",
+      "remote": false,
+      "employmentType": "Full-time",
+      "salaryMin": 90000,
+      "salaryMax": 130000,
+      "currency": "$",
+      "description": "Robinhood's iOS team is looking for a passionate Junior Developer to help build our investing and fintech mobile app. You'll work closely with senior engineers to implement new product features using SwiftUI, write unit and snapshot tests, participate in code reviews, and learn best practices for building high-quality consumer iOS apps at scale.",
+      "requirements": [
+        "1-3 years of iOS development experience",
+        "Basic Swift and SwiftUI knowledge",
+        "Understanding of MVVM or MVC patterns",
+        "Familiarity with Git and code review workflows",
+        "Strong desire to learn and grow",
+        "Degree in Computer Science or equivalent bootcamp experience"
+      ],
+      "benefits": [
+        "Health Insurance",
+        "Stock Options",
+        "401(k)",
+        "Mentorship Program",
+        "Commuter Benefits",
+        "Wellness Stipend"
+      ],
+      "postedDate": "2026-06-05T00:00:00Z"
+    },
+    {
+      "id": "JOB019",
+      "title": "Engineering Manager, Mobile",
+      "company": "Coinbase",
+      "companyDescription": "Coinbase is a publicly traded American company that operates a cryptocurrency exchange platform. Coinbase's mission is to increase economic freedom in the world by building the trusted bridge between the legacy financial system and the cryptoeconomy.",
+      "location": "Remote",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 190000,
+      "salaryMax": 260000,
+      "currency": "$",
+      "description": "Coinbase is seeking an Engineering Manager for our Mobile Platform team. You'll lead a team of 8–12 iOS and Android engineers, drive technical strategy for the Coinbase app, partner with product and design to define roadmaps, conduct performance reviews, establish engineering best practices, and help the team ship high-quality, secure fintech experiences.",
+      "requirements": [
+        "3+ years engineering management experience",
+        "Background as a mobile engineer (iOS or Android)",
+        "Experience growing and developing engineering teams",
+        "Strong technical judgment and ability to drive architectural decisions",
+        "Experience with agile methodologies (Scrum or Kanban)",
+        "Passion for crypto and financial technology"
+      ],
+      "benefits": [
+        "Fully Remote",
+        "Crypto Bonus",
+        "Stock Options",
+        "Health Coverage",
+        "401(k)",
+        "Annual Learning Budget"
+      ],
+      "postedDate": "2026-05-14T00:00:00Z"
+    },
+    {
+      "id": "JOB020",
+      "title": "Mobile Software Engineer",
+      "company": "Pinterest",
+      "companyDescription": "Pinterest is an American image sharing and social media service designed to enable saving and discovery of information on the internet using images and, on a smaller scale, animated GIFs and videos. Pinterest's mission is to bring everyone the inspiration to create a life they love.",
+      "location": "San Francisco, CA",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 130000,
+      "salaryMax": 175000,
+      "currency": "$",
+      "description": "Pinterest's Mobile team is hiring a Software Engineer to improve how users discover and save inspirational content on iOS. You'll build and optimize our visual search and recommendations features using Swift, improve collection view and image loading performance, work with our ML team to integrate on-device models, and run product experiments.",
+      "requirements": [
+        "3+ years iOS development experience",
+        "Strong Swift and UIKit skills",
+        "Experience with image rendering and collection view performance",
+        "Familiarity with Core ML or TensorFlow Lite",
+        "Experience with large-scale data fetching and caching strategies",
+        "A strong portfolio of shipped iOS apps"
+      ],
+      "benefits": [
+        "Remote Work",
+        "Health & Dental",
+        "Pinterest Stock",
+        "Flexible PTO",
+        "Parental Leave",
+        "Learning Budget"
+      ],
+      "postedDate": "2026-06-06T00:00:00Z"
+    },
+    {
+      "id": "JOB021",
+      "title": "iOS Contract Developer",
+      "company": "Accenture",
+      "companyDescription": "Accenture is a global professional services company with leading capabilities in digital, cloud and security. Combining unmatched experience and specialized skills across more than 40 industries, Accenture offers Strategy and Consulting, Technology and Operations services.",
+      "location": "Chicago, IL",
+      "remote": true,
+      "employmentType": "Contract",
+      "salaryMin": 80,
+      "salaryMax": 120,
+      "currency": "$",
+      "description": "Accenture is seeking an iOS Contract Developer to join a 6-month engagement building a digital banking app for a Fortune 500 financial client. You'll implement features using Swift and SwiftUI, integrate with RESTful banking APIs, ensure PCI-DSS compliance in the mobile layer, and collaborate with offshore and onshore teams using Agile ceremonies.",
+      "requirements": [
+        "4+ years iOS development (Swift required)",
+        "Experience with financial or regulated industry apps a plus",
+        "Comfortable with Agile/Scrum in distributed teams",
+        "Strong Git and code review practices",
+        "Available to start within 2 weeks",
+        "US work authorization required"
+      ],
+      "benefits": [
+        "Competitive Hourly Rate",
+        "Remote Flexibility",
+        "Contract-to-hire Path",
+        "Modern Tech Stack",
+        "Professional Mentorship",
+        "Interesting Client Projects"
+      ],
+      "postedDate": "2026-06-01T00:00:00Z"
+    },
+    {
+      "id": "JOB022",
+      "title": "AR/VR Software Engineer",
+      "company": "Meta",
+      "companyDescription": "Meta Platforms is the world's largest social media company and metaverse pioneer. Through Facebook, Instagram, WhatsApp, and the Quest VR platform, Meta connects billions of people and is building the next evolution of social connection in immersive virtual and augmented reality environments.",
+      "location": "Menlo Park, CA",
+      "remote": false,
+      "employmentType": "Full-time",
+      "salaryMin": 170000,
+      "salaryMax": 240000,
+      "currency": "$",
+      "description": "Meta Reality Labs is seeking an AR/VR Software Engineer to build the social and productivity experiences for Quest headsets and Ray-Ban Smart Glasses. You'll develop immersive mixed reality features using C++, implement spatial audio and hand-tracking algorithms, optimize for the extremely constrained compute environment of standalone XR devices, and collaborate with world-class XR researchers.",
+      "requirements": [
+        "5+ years software engineering experience",
+        "Strong C++ skills",
+        "Experience with 3D graphics APIs (OpenXR, Vulkan, or Metal)",
+        "Familiarity with computer vision or SLAM algorithms a plus",
+        "Understanding of rendering pipelines and GPU profiling",
+        "Passion for the future of spatial computing"
+      ],
+      "benefits": [
+        "Health, Dental & Vision",
+        "Meta Quest Devices",
+        "Generous RSUs",
+        "401(k) with Match",
+        "On-site Amenities",
+        "Parental Leave"
+      ],
+      "postedDate": "2026-05-16T00:00:00Z"
+    },
+    {
+      "id": "JOB023",
+      "title": "iOS Intern",
+      "company": "Twitter / X",
+      "companyDescription": "X, formerly known as Twitter, is a social media and social networking service. It allows registered users to post short messages, follow other users, and interact via likes, reposts, and replies. X Corp is developing the platform into a super-app encompassing messaging, payments, and AI.",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "employmentType": "Internship",
+      "salaryMin": 45,
+      "salaryMax": 60,
+      "currency": "$",
+      "description": "X is seeking a motivated iOS intern for a 12-week summer program. You'll be embedded in one of our iOS feature teams, working on real production features that reach hundreds of millions of users. Interns at X are treated like full engineers — you'll attend design reviews, participate in code reviews, and ship meaningful changes before the summer ends.",
+      "requirements": [
+        "Pursuing a BS or MS in Computer Science or related field",
+        "Foundational Swift knowledge",
+        "Completion of at least 2 semesters of computer science coursework",
+        "Personal iOS projects or app store submissions a plus",
+        "Strong communication and collaboration skills",
+        "Available for full-time internship (May–August)"
+      ],
+      "benefits": [
+        "Competitive Internship Pay",
+        "Housing Stipend",
+        "Mentorship",
+        "Full-time Return Offer Potential",
+        "Team Events",
+        "Tech Gear Provided"
+      ],
+      "postedDate": "2026-06-07T00:00:00Z"
+    },
+    {
+      "id": "JOB024",
+      "title": "Senior Software Engineer, iOS",
+      "company": "Figma",
+      "companyDescription": "Figma is the leading collaborative design platform, used by over 4 million design and development teams worldwide. Figma's mission is to make design accessible to everyone by building tools that enable teams to design, prototype, and build products together in real time.",
+      "location": "San Francisco, CA",
+      "remote": true,
+      "employmentType": "Full-time",
+      "salaryMin": 155000,
+      "salaryMax": 210000,
+      "currency": "$",
+      "description": "Figma is hiring a Senior iOS Engineer to build our mobile design and prototyping tools. You'll implement high-fidelity rendering of complex design documents using Core Graphics and Metal, build real-time collaboration features with WebSocket and CRDTs, improve rendering performance of large canvases, and shape the future of mobile-first design tools.",
+      "requirements": [
+        "6+ years iOS development",
+        "Strong Core Graphics and custom drawing experience",
+        "Experience with Metal or custom rendering pipelines",
+        "Familiarity with real-time collaboration and conflict resolution",
+        "Strong algorithmic thinking and problem-solving",
+        "An eye for pixel-perfect UI and design quality"
+      ],
+      "benefits": [
+        "Remote Work",
+        "Company Equity",
+        "Generous Health Benefits",
+        "Figma Design Tools",
+        "Learning Budget",
+        "Home Office Allowance"
+      ],
+      "postedDate": "2026-05-27T00:00:00Z"
+    },
+    {
+      "id": "JOB025",
+      "title": "iOS Freelance Developer",
+      "company": "Toptal",
+      "companyDescription": "Toptal is an exclusive network of the top freelance software developers, designers, finance experts, product managers, and project managers in the world. Top companies hire Toptal freelancers for their most important projects.",
+      "location": "Remote (Worldwide)",
+      "remote": true,
+      "employmentType": "Freelance",
+      "salaryMin": 70,
+      "salaryMax": 150,
+      "currency": "$",
+      "description": "Toptal is looking for experienced iOS freelance developers to join our elite network and work with top-tier clients worldwide. As a Toptal iOS developer, you'll work on meaningful projects for funded startups and Fortune 500 companies, set your own schedule, work 100% remotely, and receive premium pay rates reserved for the top 3% of global talent.",
+      "requirements": [
+        "5+ years professional iOS development",
+        "Strong portfolio of shipped iOS applications",
+        "Expert Swift skills",
+        "Ability to work independently and manage client relationships",
+        "Excellent written and verbal English communication",
+        "Pass Toptal's rigorous technical screening process"
+      ],
+      "benefits": [
+        "100% Remote",
+        "Premium Hourly Rates",
+        "Flexible Schedule",
+        "Global Client Network",
+        "No Sales Overhead",
+        "Community of Top Engineers"
+      ],
+      "postedDate": "2026-06-07T00:00:00Z"
+    }
+  ]
+}
